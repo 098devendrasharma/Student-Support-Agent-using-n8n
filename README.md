@@ -32,7 +32,7 @@
 
 ## Overview
 
-**CareerPath AI** is a fully automated, multi-agent career counselling system built by [Regex Software Services](https://github.com/navneetsxngh). A student opens a chat widget on the website, shares their name, email, and educational background — and within minutes receives a structured, phase-by-phase, 12-month career roadmap powered by a verified Supabase vector knowledge base.
+**CareerPath AI** is a fully automated, multi-agent career counselling system built by [Regex Software Services](https://github.com/098devendrasharma). A student opens a chat widget on the website, shares their name, email, and educational background — and within minutes receives a structured, phase-by-phase, 12-month career roadmap powered by a verified Supabase vector knowledge base.
 
 The system routes students to one of two specialist AI agents:
 
@@ -203,7 +203,7 @@ Both agents query their respective Supabase vector tables using the student's st
 ## Repository Structure
 
 ```
-Student-Counselling-Agent-using-n8n/
+Student-Support-Agent-using-n8n/
 │
 ├── index.html                  # Full frontend — landing page + chat widget
 │
@@ -236,8 +236,8 @@ Student-Counselling-Agent-using-n8n/
 ### Step 1 — Clone the Repository
 
 ```bash
-git clone https://github.com/navneetsxngh/Student-Counselling-Agent-using-n8n.git
-cd Student-Counselling-Agent-using-n8n
+git clone https://github.com/098devendrasharma/Student-Support-Agent-using-n8n.git
+cd Student-Support-Agent-using-n8n
 ```
 
 ---
@@ -478,19 +478,16 @@ Yes — duplicate either counsellor agent node, create a new Supabase table for 
 
 ---
 
-## License
-
-This project is licensed under the **MIT License** — see [`LICENSE`](./LICENSE) for details.
 
 ```
-Copyright (c) 2026 Navneet Singh
+Copyright (c) 2026 Devendra Sharma
 ```
 
 ---
 
 <div align="center">
 
-Built with by **Navneet Singh** · [Regex Software Services](https://github.com/navneetsxngh)
+Built with by **Devendra Sharma** · [Regex Software Services](https://github.com/098devendrasharma)
 
 **Stack:** n8n · GPT-4o Mini · Supabase · Google Sheets · Vanilla HTML
 
